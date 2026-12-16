@@ -2,7 +2,7 @@
 
 # Wavebrook Android SDK
 
-Wavebrook's advanced platform allows you to monetize your app's data while maintaining transparency for users and compliance with industry standards such as GDPR and Google Play. 
+Wavebrook's advanced platform allows you to earn revenue from network measurements while maintaining transparency for users and compliance with industry standards such as GDPR and Google Play.
 Boost your app's revenue with ease.
 
 Get more information at https://wavebrook.com
